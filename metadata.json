@@ -1,0 +1,6 @@
+{
+  "name": "온보딩 가이드 챗봇",
+  "description": "신입사원 및 사회초년생의 회사 적응을 돕는 대한민국 노동관계 법령 기준 FAQ 온보딩 가이드 전문 챗봇",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

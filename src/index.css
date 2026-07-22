@@ -1,0 +1,110 @@
+@import "tailwindcss";
+
+@layer base {
+  body {
+    font-family: 'Pretendard', -apple-system, BlinkMacSystemFont, system-ui, Roboto, 'Helvetica Neue', 'Segoe UI', 'Apple SD Gothic Neo', 'Noto Sans KR', 'Malgun Gothic', sans-serif;
+    background-color: #FFF9FA;
+    color: #372A2D;
+  }
+
+  h1, h2, h3, h4, h5, h6, .font-cute, .font-bold-cute {
+    font-family: 'Pretendard', sans-serif;
+  }
+}
+
+/* Soft Pastel Tulip Palette Utility Classes */
+.bg-pastel-pink-50 {
+  background-color: #FFF5F7;
+}
+.bg-pastel-pink-100 {
+  background-color: #FFE4E6;
+}
+.bg-pastel-pink-200 {
+  background-color: #FECDD3;
+}
+.bg-pastel-pink-500 {
+  background-color: #F43F5E;
+}
+.bg-pastel-pink-600 {
+  background-color: #E11D48;
+}
+
+.bg-pastel-peach-50 {
+  background-color: #FFFBEB;
+}
+.bg-pastel-peach-100 {
+  background-color: #FFEDD5;
+}
+.bg-pastel-peach-200 {
+  background-color: #FED7AA;
+}
+
+.bg-pastel-sage-50 {
+  background-color: #F7FEE7;
+}
+.bg-pastel-sage-100 {
+  background-color: #ECFDF5;
+}
+.bg-pastel-sage-200 {
+  background-color: #D9F99D;
+}
+
+.text-pastel-pink-700 {
+  color: #BE123C;
+}
+.text-pastel-pink-600 {
+  color: #E11D48;
+}
+.text-pastel-pink-500 {
+  color: #F43F5E;
+}
+
+.text-pastel-sage-800 {
+  color: #365314;
+}
+.text-pastel-sage-700 {
+  color: #4D6228;
+}
+
+.border-pastel-pink-200 {
+  border-color: #FECDD3;
+}
+.border-pastel-peach-200 {
+  border-color: #FED7AA;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(4px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.animate-fade-in {
+  animation: fadeIn 0.25s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}
+
+/* Custom Print styles */
+@media print {
+  header,
+  .sticky,
+  button,
+  textarea {
+    display: none !important;
+  }
+
+  body {
+    background-color: white !important;
+    color: black !important;
+  }
+
+  main {
+    max-width: 100% !important;
+    padding: 0 !important;
+  }
+}
+
